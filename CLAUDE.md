@@ -62,6 +62,9 @@ Kill Team 3rd edition, Sanctifiers. Source: Wahapedia page (no roster file). Det
 - Two tabs only: Strategic Gambit (collapsible, collapsed by default via `COLLAPSIBLE` / `collapsed`) and Action. Strategic Gambit holds Ministorum Sermon and Ecclesiarchy Texts; Action holds equipment (left) and strategy plus firefight ploys (right). Operative abilities and actions (`kind:"unit"`) are not in the tabs: they appear only on the operative card.
 - Operative card (selected via Show operative): name, one row of three columns (stats | "Ranged weapon" table | "Melee weapon" table, the type is the first table header; stacks below 760px), "Abilities & actions" (unit cards without the operative name in `src`, short `sum` of 15 words max, `.oabil` class: description 1.05em, names .65rem), "Picked ploys & equipment" (picked cards that apply to the operative, names .91rem, `.opick`), weapon-rule glossary, and the keyword tags last. Card ids on the operative card use the prefix `u-` to avoid duplicates with the tab cards.
 
+## Warpcoven list (`lists/mine/warpcoven.html`)
+Kill Team 3rd edition, Warpcoven (Thousand Sons). Copy of the Sanctifiers page with the Boon of Tzeentch pick row on each Sorcerer's operative card. Details in `context/kill-team.md`; gzipped HTML 11.0 KB.
+
 ## Black Death City list (`lists/mine/black-death-city.html`)
 Black Death City playtest 1.01, Guild Mercenaries warband, 994 silver, 10 fighters. Source: `rules/BlackDeathCity-Playtest-1.01.pdf` (pp. 26-28 weapon traits, 51-70 Guild Mercenaries). Details and rulebook page map: `context/black-death-city.md`. Final version, do not restructure unless asked.
 - Kill Team style, no phases or trackers: Show fighter chips (tap the selected chip again to show all, key `bdc-sel`), then one full-width card per distinct loadout: High Wizard, Guild Wizard, Champion (Sword, Flail), Champion (Warhammer), Hunting Dog x3, Guild Mercenary x3. Data in `FIGHTERS` / `WEAP`.

@@ -1,0 +1,1511 @@
+{
+ "name": "Sport 2500",
+ "game": "Legions Imperialis",
+ "gamemode": "standard",
+ "faction": "Solar Auxilia",
+ "allegiance": "Traitor",
+ "pts": 2500,
+ "limit": 2500,
+ "source": "Pasted Legion Builder roster; stats and rules from Epic Heresy (epicheresy.ru/li2023)",
+ "formation_rules": {
+  "Forward Positions": "https://epicheresy.ru/li2023/factions/solar_auxilia/formations/#solar-auxilia-pioneer-company",
+  "Disciplined Ranks": "https://epicheresy.ru/li2023/factions/solar_auxilia/formations/#solar-auxilia-sub-cohort",
+  "Tank Commander": "https://epicheresy.ru/li2023/factions/solar_auxilia/#tank-commander",
+  "Mobile Fortifications": "https://epicheresy.ru/li2023/factions/solar_auxilia/formations/#solar-auxilia-super-heavy-company"
+ },
+ "formations": [
+  {
+   "id": "pioneer-1",
+   "name": "Solar Auxilia Pioneer Company",
+   "pts": 420,
+   "strength": 10,
+   "bp": 5,
+   "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/formations/#solar-auxilia-pioneer-company",
+   "rules": [
+    "Forward Positions"
+   ],
+   "note": "Strength 10 excludes the 6 Tarantulas (Automated Sentry).",
+   "units": [
+    {
+     "slot": "HQ",
+     "role": "compulsory",
+     "name": "Auxilia Tactical Command",
+     "size": 1,
+     "pts": 10,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-tactical-command-detachment-10-points",
+     "rules": [
+      "Commander",
+      "Inspire",
+      "Solar Auxilia HQ"
+     ],
+     "weapons": [
+      "Volkite chargers"
+     ]
+    },
+    {
+     "slot": "Core",
+     "role": "compulsory",
+     "name": "Auxilia Veletaris Storm Section",
+     "size": 6,
+     "pts": 55,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-veletaris-storm-section-40-points",
+     "rules": [
+      "Steadfast"
+     ],
+     "weapons": [
+      "Auxilia laspistols",
+      "Power axes"
+     ],
+     "base_pts": 40,
+     "upgrades": [
+      {
+       "name": "Additional Veletarii",
+       "count": 2,
+       "pts": 15
+      }
+     ]
+    },
+    {
+     "slot": "Bastion",
+     "role": "compulsory",
+     "name": "Auxilia Tarantula Battery",
+     "size": 6,
+     "pts": 55,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-tarantula-battery-30-points",
+     "rules": [
+      "Automated Sentry"
+     ],
+     "weapons": [
+      "Hyperios air-defence missile launcher"
+     ],
+     "base_pts": 30,
+     "upgrades": [
+      {
+       "name": "Additional Tarantula",
+       "count": 3,
+       "pts": 25
+      }
+     ],
+     "loadout": [
+      {
+       "slot": "Main",
+       "weapon": "Hyperios air-defence missile launcher",
+       "models": 3
+      }
+     ],
+     "note": "Roster gives Hyperios for 3 of 6 models; the datasheet default for the others is the Tarantula lascannon battery. Automated Sentry: not counted for Break Point."
+    },
+    {
+     "slot": "Bastion",
+     "role": "optional",
+     "name": "Auxilia Tarantula Battery",
+     "size": 6,
+     "pts": 55,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-tarantula-battery-30-points",
+     "rules": [
+      "Automated Sentry"
+     ],
+     "weapons": [
+      "Hyperios air-defence missile launcher"
+     ],
+     "base_pts": 30,
+     "upgrades": [
+      {
+       "name": "Additional Tarantula",
+       "count": 3,
+       "pts": 25
+      }
+     ],
+     "loadout": [
+      {
+       "slot": "Main",
+       "weapon": "Hyperios air-defence missile launcher",
+       "models": 3
+      }
+     ],
+     "note": "Roster gives Hyperios for 3 of 6 models; the datasheet default for the others is the Tarantula lascannon battery. Automated Sentry: not counted for Break Point."
+    },
+    {
+     "slot": "Air Support",
+     "role": "optional",
+     "name": "Auxilia Thunderbolt Squadron",
+     "size": 2,
+     "pts": 160,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-thunderbolt-squadron-80-points",
+     "rules": [
+      "Flyer",
+      "Interceptor",
+      "Jink"
+     ],
+     "weapons": [
+      "Quad autocannons",
+      "Thunderbolt twin-linked lascannon",
+      "Skystrike missiles"
+     ],
+     "base_pts": 80,
+     "upgrades": [
+      {
+       "name": "Additional Thunderbolt",
+       "count": 1,
+       "pts": 80
+      }
+     ],
+     "loadout": [
+      {
+       "slot": "Nose",
+       "weapon": "Quad autocannon",
+       "models": 2
+      },
+      {
+       "slot": "Wing",
+       "weapon": "Skystrike missiles",
+       "models": 2
+      }
+     ]
+    },
+    {
+     "slot": "Air Support",
+     "role": "choice",
+     "name": "Auxilia Marauder Bomber Squadron (Marauder Colossus)",
+     "size": 1,
+     "pts": 85,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-marauder-colossus",
+     "rules": [
+      "Flyer",
+      "Jink"
+     ],
+     "weapons": [
+      "Nose Mounted heavy bolter",
+      "Rear Mounted heavy bolter",
+      "Colossus bomb",
+      "Hellstrike missiles"
+     ],
+     "base_pts": 85,
+     "loadout": [
+      {
+       "slot": "Chassis",
+       "weapon": "Marauder Colossus",
+       "models": 1
+      },
+      {
+       "slot": "Wing 1",
+       "weapon": "Hellstrike missiles",
+       "models": 1
+      },
+      {
+       "slot": "Wing 2",
+       "weapon": "Hellstrike missiles",
+       "models": 1
+      }
+     ],
+     "note": "Squadron datasheet: auxilia-marauder-bomber-squadron-85-points; Colossus variant profile is free."
+    }
+   ]
+  },
+  {
+   "id": "pioneer-2",
+   "name": "Solar Auxilia Pioneer Company",
+   "pts": 925,
+   "strength": 45,
+   "bp": 23,
+   "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/formations/#solar-auxilia-pioneer-company",
+   "rules": [
+    "Forward Positions"
+   ],
+   "units": [
+    {
+     "slot": "HQ",
+     "role": "compulsory",
+     "name": "Auxilia Tactical Command",
+     "size": 1,
+     "pts": 10,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-tactical-command-detachment-10-points",
+     "rules": [
+      "Commander",
+      "Inspire",
+      "Solar Auxilia HQ"
+     ],
+     "weapons": [
+      "Volkite chargers"
+     ]
+    },
+    {
+     "slot": "Core",
+     "role": "compulsory",
+     "name": "Auxilia Veletaris Storm Section",
+     "size": 6,
+     "pts": 55,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-veletaris-storm-section-40-points",
+     "rules": [
+      "Steadfast"
+     ],
+     "weapons": [
+      "Auxilia laspistols",
+      "Power axes"
+     ],
+     "base_pts": 40,
+     "upgrades": [
+      {
+       "name": "Additional Veletarii",
+       "count": 2,
+       "pts": 15
+      }
+     ]
+    },
+    {
+     "slot": "Bastion",
+     "role": "compulsory",
+     "name": "Auxilia Rapier Battery",
+     "size": 4,
+     "pts": 60,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-rapier-battery-60-points",
+     "rules": [
+      "Bulky",
+      "Chain of Command"
+     ],
+     "weapons": [
+      "Laser destroyer array"
+     ],
+     "loadout": [
+      {
+       "slot": "Main",
+       "weapon": "Laser destroyer array",
+       "models": 4
+      }
+     ]
+    },
+    {
+     "slot": "Bastion",
+     "role": "compulsory",
+     "name": "Auxilia Rapier Battery",
+     "size": 8,
+     "pts": 110,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-rapier-battery-60-points",
+     "rules": [
+      "Bulky",
+      "Chain of Command"
+     ],
+     "weapons": [
+      "Quad launcher"
+     ],
+     "base_pts": 60,
+     "upgrades": [
+      {
+       "name": "Additional Rapier",
+       "count": 4,
+       "pts": 50
+      }
+     ],
+     "loadout": [
+      {
+       "slot": "Main",
+       "weapon": "Quad launcher",
+       "models": 4
+      }
+     ],
+     "note": "Roster gives Quad launcher for 4 of 8 models; the other 4 are not specified (datasheet: Laser destroyer array, quad launcher or mole mortar)."
+    },
+    {
+     "slot": "Air Support",
+     "role": "optional",
+     "name": "Auxilia Thunderbolt Squadron",
+     "size": 2,
+     "pts": 160,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-thunderbolt-squadron-80-points",
+     "rules": [
+      "Flyer",
+      "Interceptor",
+      "Jink"
+     ],
+     "weapons": [
+      "Quad autocannons",
+      "Thunderbolt twin-linked lascannon",
+      "Hellstrike missiles"
+     ],
+     "base_pts": 80,
+     "upgrades": [
+      {
+       "name": "Additional Thunderbolt",
+       "count": 1,
+       "pts": 80
+      }
+     ],
+     "loadout": [
+      {
+       "slot": "Nose",
+       "weapon": "Quad autocannon",
+       "models": 2
+      },
+      {
+       "slot": "Wing",
+       "weapon": "Hellstrike missiles",
+       "models": 2
+      }
+     ]
+    },
+    {
+     "slot": "Vanguard",
+     "role": "compulsory",
+     "name": "Auxilia Aethon Heavy Sentinel Patrol",
+     "size": 6,
+     "pts": 80,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-aethon-heavy-sentinel-patrol-35-points",
+     "rules": [
+      "Forward Deployment"
+     ],
+     "weapons": [
+      "Multi-laser",
+      "Sentinel missile launcher"
+     ],
+     "base_pts": 35,
+     "upgrades": [
+      {
+       "name": "Additional Sentinel",
+       "count": 4,
+       "pts": 45
+      }
+     ]
+    },
+    {
+     "slot": "Vanguard",
+     "role": "choice",
+     "name": "Auxilia Aethon Heavy Sentinel Patrol",
+     "size": 6,
+     "pts": 80,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-aethon-heavy-sentinel-patrol-35-points",
+     "rules": [
+      "Forward Deployment"
+     ],
+     "weapons": [
+      "Multi-laser",
+      "Sentinel missile launcher"
+     ],
+     "base_pts": 35,
+     "upgrades": [
+      {
+       "name": "Additional Sentinel",
+       "count": 4,
+       "pts": 45
+      }
+     ]
+    },
+    {
+     "slot": "Artillery",
+     "role": "compulsory",
+     "name": "Auxilia Basilisk Battery",
+     "size": 12,
+     "pts": 370,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-basilisk-battery-130-points",
+     "rules": [
+      "Chain of Command",
+      "Explorator Adaptation"
+     ],
+     "weapons": [
+      "Earthshaker cannon"
+     ],
+     "base_pts": 130,
+     "upgrades": [
+      {
+       "name": "Additional Basilisk",
+       "count": 8,
+       "pts": 240
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "subcohort",
+   "name": "Solar Auxilia Sub-Cohort",
+   "pts": 345,
+   "strength": 23,
+   "bp": 12,
+   "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/formations/#solar-auxilia-sub-cohort",
+   "rules": [
+    "Disciplined Ranks"
+   ],
+   "units": [
+    {
+     "slot": "HQ",
+     "role": "compulsory",
+     "name": "Auxilia Tactical Command",
+     "size": 1,
+     "pts": 10,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-tactical-command-detachment-10-points",
+     "rules": [
+      "Commander",
+      "Inspire",
+      "Solar Auxilia HQ"
+     ],
+     "weapons": [
+      "Volkite chargers"
+     ]
+    },
+    {
+     "slot": "Core",
+     "role": "compulsory",
+     "name": "Auxilia Lasrifle Tercio",
+     "size": 4,
+     "pts": 30,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-lasrifle-tercio-30-points",
+     "rules": [
+      "Chain of Command",
+      "Line"
+     ],
+     "weapons": [
+      "Auxilia lasrifles"
+     ]
+    },
+    {
+     "slot": "Core",
+     "role": "compulsory",
+     "name": "Auxilia Lasrifle Tercio",
+     "size": 4,
+     "pts": 30,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-lasrifle-tercio-30-points",
+     "rules": [
+      "Chain of Command",
+      "Line"
+     ],
+     "weapons": [
+      "Auxilia lasrifles"
+     ]
+    },
+    {
+     "slot": "Support",
+     "role": "compulsory",
+     "name": "Auxilia Ogryn Charonite Section",
+     "size": 4,
+     "pts": 70,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-ogryn-charonite-section-70-points",
+     "rules": [
+      "Bulky",
+      "Furious Charge"
+     ],
+     "weapons": [
+      "Charonite claws"
+     ]
+    },
+    {
+     "slot": "Transport",
+     "role": "optional",
+     "name": "Auxilia Dracosan Detachment",
+     "size": 1,
+     "pts": 42,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-dracosan-detachment-42-points-per-model",
+     "rules": [
+      "Explorator Adaptation",
+      "Large Transport"
+     ],
+     "weapons": [
+      "Hull Mounted twin lascannon"
+     ],
+     "note": "Roster lists no weapon change; default hull twin lascannon (no pintle)."
+    },
+    {
+     "slot": "Transport",
+     "role": "optional",
+     "name": "Auxilia Arvus Lighter",
+     "size": 2,
+     "pts": 24,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-arvus-lighter-12-points-per-model",
+     "rules": [
+      "Flyer",
+      "Hover",
+      "Jink",
+      "Transport"
+     ],
+     "weapons": [],
+     "base_pts": 12,
+     "upgrades": [
+      {
+       "name": "Additional Arvus Lighter",
+       "count": 1,
+       "pts": 12
+      }
+     ]
+    },
+    {
+     "slot": "Transport",
+     "role": "optional",
+     "name": "Auxilia Arvus Lighter",
+     "size": 2,
+     "pts": 24,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-arvus-lighter-12-points-per-model",
+     "rules": [
+      "Flyer",
+      "Hover",
+      "Jink",
+      "Transport"
+     ],
+     "weapons": [],
+     "base_pts": 12,
+     "upgrades": [
+      {
+       "name": "Additional Arvus Lighter",
+       "count": 1,
+       "pts": 12
+      }
+     ]
+    },
+    {
+     "slot": "Core",
+     "role": "optional",
+     "name": "Auxilia Lasrifle Tercio",
+     "size": 4,
+     "pts": 30,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-lasrifle-tercio-30-points",
+     "rules": [
+      "Chain of Command",
+      "Line"
+     ],
+     "weapons": [
+      "Auxilia lasrifles"
+     ]
+    },
+    {
+     "slot": "Air Support",
+     "role": "choice",
+     "name": "Auxilia Marauder Bomber Squadron (Marauder Pathfinder)",
+     "size": 1,
+     "pts": 85,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-marauder-pathfinder",
+     "rules": [
+      "Auger Array",
+      "Flyer",
+      "Jink"
+     ],
+     "weapons": [
+      "Nose Mounted heavy bolter",
+      "Rear Mounted heavy bolter",
+      "Hellstrike missiles"
+     ],
+     "base_pts": 85,
+     "loadout": [
+      {
+       "slot": "Chassis",
+       "weapon": "Marauder Pathfinder",
+       "models": 1
+      },
+      {
+       "slot": "Wing 1",
+       "weapon": "Hellstrike missiles",
+       "models": 1
+      },
+      {
+       "slot": "Wing 2",
+       "weapon": "Hellstrike missiles",
+       "models": 1
+      }
+     ],
+     "note": "Squadron datasheet: auxilia-marauder-bomber-squadron-85-points; Pathfinder variant profile is free."
+    }
+   ]
+  },
+  {
+   "id": "superheavy",
+   "name": "Solar Auxilia Super-heavy Company",
+   "pts": 325,
+   "strength": 3,
+   "bp": 2,
+   "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/formations/#solar-auxilia-super-heavy-company",
+   "rules": [
+    "Tank Commander",
+    "Mobile Fortifications"
+   ],
+   "units": [
+    {
+     "slot": "HQ",
+     "role": "compulsory",
+     "name": "Tank Commander",
+     "size": 1,
+     "pts": 10,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/#tank-commander",
+     "rules": [
+      "Solar Auxilia HQ"
+     ],
+     "weapons": [],
+     "note": "Upgrade of one Super-heavy Vehicle from a Compulsory Detachment (+10 pts, Morale +1 up to 2+); does not add a model (Strength 3)."
+    },
+    {
+     "slot": "Heavy Armour",
+     "role": "compulsory",
+     "name": "Auxilia Stormhammer Squadron",
+     "size": 1,
+     "pts": 105,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-stormhammer-squadron-100-points",
+     "rules": [
+      "Chain of Command",
+      "Explorator Adaptation"
+     ],
+     "weapons": [
+      "Stormhammer cannon",
+      "Dual battlecannon",
+      "Co-axial multi-laser",
+      "Hull Mounted lascannon",
+      "Stormhammer lascannon sponsons"
+     ],
+     "base_pts": 100,
+     "upgrades": [
+      {
+       "name": "Stormhammer lascannon sponsons (replace multi-laser sponsons)",
+       "count": 1,
+       "pts": 5
+      }
+     ],
+     "loadout": [
+      {
+       "slot": "Sponsons",
+       "weapon": "Lascannons",
+       "models": 1
+      },
+      {
+       "slot": "Pintle",
+       "weapon": null,
+       "models": 1
+      }
+     ]
+    },
+    {
+     "slot": "Heavy Armour",
+     "role": "compulsory",
+     "name": "Auxilia Stormhammer Squadron",
+     "size": 1,
+     "pts": 105,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-stormhammer-squadron-100-points",
+     "rules": [
+      "Chain of Command",
+      "Explorator Adaptation"
+     ],
+     "weapons": [
+      "Stormhammer cannon",
+      "Dual battlecannon",
+      "Co-axial multi-laser",
+      "Hull Mounted lascannon",
+      "Stormhammer lascannon sponsons"
+     ],
+     "base_pts": 100,
+     "upgrades": [
+      {
+       "name": "Stormhammer lascannon sponsons (replace multi-laser sponsons)",
+       "count": 1,
+       "pts": 5
+      }
+     ],
+     "loadout": [
+      {
+       "slot": "Sponsons",
+       "weapon": "Lascannons",
+       "models": 1
+      },
+      {
+       "slot": "Pintle",
+       "weapon": null,
+       "models": 1
+      }
+     ]
+    },
+    {
+     "slot": "Heavy Armour",
+     "role": "compulsory",
+     "name": "Auxilia Stormhammer Squadron",
+     "size": 1,
+     "pts": 105,
+     "ref": "https://epicheresy.ru/li2023/factions/solar_auxilia/detachments/#auxilia-stormhammer-squadron-100-points",
+     "rules": [
+      "Chain of Command",
+      "Explorator Adaptation"
+     ],
+     "weapons": [
+      "Stormhammer cannon",
+      "Dual battlecannon",
+      "Co-axial multi-laser",
+      "Hull Mounted lascannon",
+      "Stormhammer lascannon sponsons"
+     ],
+     "base_pts": 100,
+     "upgrades": [
+      {
+       "name": "Stormhammer lascannon sponsons (replace multi-laser sponsons)",
+       "count": 1,
+       "pts": 5
+      }
+     ],
+     "loadout": [
+      {
+       "slot": "Sponsons",
+       "weapon": "Lascannons",
+       "models": 1
+      },
+      {
+       "slot": "Pintle",
+       "weapon": null,
+       "models": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "knights-moirax",
+   "name": "Knight Household Lance",
+   "pts": 135,
+   "strength": 6,
+   "bp": 3,
+   "ref": "https://epicheresy.ru/li2023/factions/knight_households/#strategic-asset-formation",
+   "note": "Strength and Break Point count Wounds (3 models x 2 W).",
+   "units": [
+    {
+     "slot": "Knight",
+     "role": "compulsory",
+     "name": "Mechanicum Knight Moirax Talon",
+     "size": 3,
+     "pts": 135,
+     "ref": "https://epicheresy.ru/li2023/factions/knight_households/detachments/#mechanicum-knight-moirax-banner-135-points",
+     "rules": [
+      "Ionic Flare Shield",
+      "Ion Shields",
+      "Nimble"
+     ],
+     "weapons": [
+      "Volkite veuglaire",
+      "Gyges siege claw"
+     ],
+     "loadout": [
+      {
+       "slot": "weapons",
+       "weapon": "Volkite veuglaire and Siege claw",
+       "models": 3
+      }
+     ],
+     "note": "Epic Heresy page names this \"Mechanicum Knight Moirax Banner\"."
+    }
+   ]
+  },
+  {
+   "id": "knights-armiger",
+   "name": "Knight Household Lance",
+   "pts": 120,
+   "strength": 6,
+   "bp": 3,
+   "ref": "https://epicheresy.ru/li2023/factions/knight_households/#strategic-asset-formation",
+   "note": "Strength and Break Point count Wounds (3 models x 2 W).",
+   "units": [
+    {
+     "slot": "Knight",
+     "role": "compulsory",
+     "name": "Knight Armiger Talon",
+     "size": 3,
+     "pts": 120,
+     "ref": "https://epicheresy.ru/li2023/factions/knight_households/detachments/#knight-armiger-banner-120-points",
+     "rules": [
+      "Ion Shields",
+      "Nimble"
+     ],
+     "weapons": [
+      "Thermal spear",
+      "Reaper chain-cleaver"
+     ],
+     "loadout": [
+      {
+       "slot": "Weapons",
+       "weapon": "Thermal spear and Reaper chain-cleaver",
+       "models": 3
+      }
+     ],
+     "note": "Epic Heresy page names this \"Knight Armiger Banner\"."
+    }
+   ]
+  },
+  {
+   "id": "knights-porphyrion",
+   "name": "Knight Household Lance",
+   "pts": 230,
+   "strength": 4,
+   "bp": 2,
+   "ref": "https://epicheresy.ru/li2023/factions/knight_households/#strategic-asset-formation",
+   "note": "Strength and Break Point count Wounds (1 model x 4 W).",
+   "units": [
+    {
+     "slot": "Knight",
+     "role": "compulsory",
+     "name": "Acastus Knight Porphyrion Banner",
+     "size": 1,
+     "pts": 230,
+     "ref": "https://epicheresy.ru/li2023/factions/knight_households/detachments/#acastus-knight-porphyrion-banner-230-points",
+     "rules": [
+      "Blessed Auto-simulacra",
+      "Independent",
+      "Ion Shields"
+     ],
+     "weapons": [
+      "Twin magna lascannon",
+      "Helios defence missiles"
+     ],
+     "loadout": [
+      {
+       "slot": "Back",
+       "weapon": "Helios defence missiles",
+       "models": 1
+      }
+     ],
+     "note": "Roster does not state the Acastus lascannon / autocannon choice."
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "Auger Array": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#auger-array",
+  "Automated Sentry": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#automated-sentry",
+  "Blessed Auto-simulacra": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#blessed-auto-simulacra",
+  "Bulky": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#bulky",
+  "Chain of Command": "https://epicheresy.ru/li2023/factions/solar_auxilia/#chain-of-command",
+  "Commander": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#commander",
+  "Explorator Adaptation": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#explorator-adaptation",
+  "Flyer": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#flyer",
+  "Forward Deployment": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#forward-deployment",
+  "Furious Charge": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#furious-charge",
+  "Hover": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#hover",
+  "Independent": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#independent",
+  "Inspire": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#inspire-x",
+  "Interceptor": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#interceptor",
+  "Ion Shields": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#ion-shield-x",
+  "Ionic Flare Shield": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#ionic-flare-shield",
+  "Jink": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#jink-x",
+  "Large Transport": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#large-transport-x",
+  "Line": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#line",
+  "Nimble": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#nimble",
+  "Solar Auxilia HQ": "https://epicheresy.ru/li2023/factions/solar_auxilia/#solar-auxilia-hq-x",
+  "Steadfast": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#steadfast",
+  "Transport": "https://epicheresy.ru/li2023/legions_imperialis_rules/special_rules/#transport-x"
+ },
+ "traits": {
+  "Accurate": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#accurate",
+  "Anti-tank": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#anti-tank",
+  "Arc": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#arc-frontrear",
+  "Armourbane": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#armourbane",
+  "Barrage": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#barrage",
+  "Bombing Run": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#bombing-run",
+  "Bunker Buster": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#bunker-buster",
+  "Co-axial": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#co-axial",
+  "Deflagrate": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#deflagrate",
+  "Demolisher": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#demolisher",
+  "Engine Killer": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#engine-killer-x",
+  "Ignores Cover": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#ignores-cover",
+  "Light": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#light",
+  "Light AT": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#light-at",
+  "Limited": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#limited-x",
+  "Point Defence": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#point-defence",
+  "Rend": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#rend",
+  "Ripple Fire": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#ripple-fire",
+  "Shred": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#shred",
+  "Skyfire": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#skyfire",
+  "Tracking": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#tracking",
+  "Wrecker": "https://epicheresy.ru/li2023/legions_imperialis_rules/weapon_traits/#wrecker-x"
+ },
+ "weapons": {
+  "Volkite chargers": [
+   {
+    "range": "8\"",
+    "dice": "1",
+    "hit": "5+",
+    "ap": "0",
+    "traits": [
+     "Deflagrate",
+     "Light"
+    ]
+   },
+   {
+    "range": "8\"",
+    "dice": "1",
+    "hit": "5+",
+    "ap": "0",
+    "traits": [
+     "Deflagrate",
+     "Light"
+    ]
+   }
+  ],
+  "Auxilia laspistols": [
+   {
+    "range": "6\"",
+    "dice": "1",
+    "hit": "5+",
+    "ap": "0",
+    "traits": [
+     "Light"
+    ]
+   },
+   {
+    "range": "6\"",
+    "dice": "1",
+    "hit": "5+",
+    "ap": "0",
+    "traits": [
+     "Light"
+    ]
+   }
+  ],
+  "Power axes": [
+   {
+    "range": "-",
+    "dice": "-",
+    "hit": "-",
+    "ap": "-",
+    "traits": [
+     "Rend"
+    ]
+   },
+   {
+    "range": "-",
+    "dice": "-",
+    "hit": "-",
+    "ap": "-",
+    "traits": [
+     "Rend"
+    ]
+   }
+  ],
+  "Hyperios air-defence missile launcher": [
+   {
+    "range": "25\"",
+    "dice": "1",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Skyfire",
+     "Tracking"
+    ]
+   }
+  ],
+  "Quad autocannons": [
+   {
+    "range": "16\"",
+    "dice": "4",
+    "hit": "5+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Light AT",
+     "Skyfire"
+    ]
+   }
+  ],
+  "Thunderbolt twin-linked lascannon": [
+   {
+    "range": "22\"",
+    "dice": "2",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Anti-tank",
+     "Skyfire"
+    ]
+   }
+  ],
+  "Skystrike missiles": [
+   {
+    "range": "30\"",
+    "dice": "2",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Anti-tank",
+     "Skyfire",
+     "Tracking"
+    ]
+   },
+   {
+    "range": "30\"",
+    "dice": "2",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Anti-tank",
+     "Skyfire",
+     "Tracking"
+    ]
+   },
+   {
+    "range": "30\"",
+    "dice": "2",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Anti-tank",
+     "Skyfire",
+     "Tracking"
+    ]
+   },
+   {
+    "range": "30\"",
+    "dice": "2",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Anti-tank",
+     "Skyfire",
+     "Tracking"
+    ]
+   }
+  ],
+  "Nose Mounted heavy bolter": [
+   {
+    "range": "12\"",
+    "dice": "3",
+    "hit": "6+",
+    "ap": "0",
+    "traits": [
+     "Arc (Front)",
+     "Light AT",
+     "Point Defence",
+     "Skyfire"
+    ]
+   },
+   {
+    "range": "12\"",
+    "dice": "3",
+    "hit": "6+",
+    "ap": "0",
+    "traits": [
+     "Arc (Front)",
+     "Light AT",
+     "Point Defence",
+     "Skyfire"
+    ]
+   }
+  ],
+  "Rear Mounted heavy bolter": [
+   {
+    "range": "12\"",
+    "dice": "3",
+    "hit": "6+",
+    "ap": "0",
+    "traits": [
+     "Arc (Rear)",
+     "Light AT",
+     "Point Defence",
+     "Skyfire"
+    ]
+   },
+   {
+    "range": "12\"",
+    "dice": "3",
+    "hit": "6+",
+    "ap": "0",
+    "traits": [
+     "Arc (Rear)",
+     "Light AT",
+     "Point Defence",
+     "Skyfire"
+    ]
+   }
+  ],
+  "Colossus bomb": [
+   {
+    "range": "-",
+    "dice": "2",
+    "hit": "4+",
+    "ap": "-3",
+    "traits": [
+     "Arc (Rear)",
+     "Bombing Run",
+     "Bunker Buster",
+     "Limited (1)"
+    ]
+   }
+  ],
+  "Hellstrike missiles": [
+   {
+    "range": "30\"",
+    "dice": "2",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Armourbane"
+    ]
+   },
+   {
+    "range": "30\"",
+    "dice": "2",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Armourbane"
+    ]
+   },
+   {
+    "range": "30\"",
+    "dice": "2",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Armourbane"
+    ]
+   },
+   {
+    "range": "30\"",
+    "dice": "2",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Armourbane"
+    ]
+   }
+  ],
+  "Laser destroyer array": [
+   {
+    "range": "15\"",
+    "dice": "2",
+    "hit": "4+",
+    "ap": "-2",
+    "traits": [
+     "Anti-tank"
+    ]
+   }
+  ],
+  "Quad launcher": [
+   {
+    "range": "6\"‑30\"",
+    "dice": "2",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Barrage",
+     "Light"
+    ]
+   },
+   {
+    "range": "16\"",
+    "dice": "1",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Demolisher",
+     "Light AT"
+    ]
+   }
+  ],
+  "Multi-laser": [
+   {
+    "range": "12\"",
+    "dice": "2",
+    "hit": "5+",
+    "ap": "0",
+    "traits": [
+     "Light AT"
+    ]
+   }
+  ],
+  "Sentinel missile launcher": [
+   {
+    "range": "20\"",
+    "dice": "2",
+    "hit": "5+",
+    "ap": "0",
+    "traits": [
+     "Light",
+     "Ignores Cover"
+    ]
+   },
+   {
+    "range": "20\"",
+    "dice": "1",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Anti-tank"
+    ]
+   }
+  ],
+  "Earthshaker cannon": [
+   {
+    "range": "8\"‑90\"",
+    "dice": "1",
+    "hit": "4+",
+    "ap": "-2",
+    "traits": [
+     "Arc (Front)",
+     "Barrage"
+    ]
+   }
+  ],
+  "Auxilia lasrifles": [
+   {
+    "range": "10\"",
+    "dice": "1",
+    "hit": "5+",
+    "ap": "0",
+    "traits": [
+     "Light",
+     "Ripple Fire"
+    ]
+   }
+  ],
+  "Charonite claws": [
+   {
+    "range": "-",
+    "dice": "-",
+    "hit": "-",
+    "ap": "-",
+    "traits": [
+     "Rend"
+    ]
+   },
+   {
+    "range": "-",
+    "dice": "-",
+    "hit": "-",
+    "ap": "-",
+    "traits": [
+     "Rend"
+    ]
+   }
+  ],
+  "Hull Mounted twin lascannon": [
+   {
+    "range": "22\"",
+    "dice": "1",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Accurate",
+     "Anti-tank"
+    ]
+   }
+  ],
+  "Stormhammer cannon": [
+   {
+    "range": "28\"",
+    "dice": "2",
+    "hit": "4+",
+    "ap": "-2",
+    "traits": [
+     "Shred"
+    ]
+   }
+  ],
+  "Dual battlecannon": [
+   {
+    "range": "25\"",
+    "dice": "2",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)"
+    ]
+   }
+  ],
+  "Co-axial multi-laser": [
+   {
+    "range": "12\"",
+    "dice": "2",
+    "hit": "4+",
+    "ap": "0",
+    "traits": [
+     "Co-axial",
+     "Light AT"
+    ]
+   }
+  ],
+  "Hull Mounted lascannon": [
+   {
+    "range": "22\"",
+    "dice": "1",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Anti-tank"
+    ]
+   },
+   {
+    "range": "22\"",
+    "dice": "1",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Anti-tank"
+    ]
+   },
+   {
+    "range": "22\"",
+    "dice": "1",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Anti-tank"
+    ]
+   },
+   {
+    "range": "22\"",
+    "dice": "1",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Anti-tank"
+    ]
+   },
+   {
+    "range": "22\"",
+    "dice": "1",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Anti-tank"
+    ]
+   },
+   {
+    "range": "22\"",
+    "dice": "1",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Anti-tank"
+    ]
+   },
+   {
+    "range": "22\"",
+    "dice": "1",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Anti-tank"
+    ]
+   },
+   {
+    "range": "22\"",
+    "dice": "1",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Anti-tank"
+    ]
+   },
+   {
+    "range": "22\"",
+    "dice": "1",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Anti-tank"
+    ]
+   },
+   {
+    "range": "22\"",
+    "dice": "1",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Anti-tank"
+    ]
+   }
+  ],
+  "Stormhammer lascannon sponsons": [
+   {
+    "range": "22\"",
+    "dice": "4",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Anti-tank"
+    ]
+   }
+  ],
+  "Volkite veuglaire": [
+   {
+    "range": "14\"",
+    "dice": "2",
+    "hit": "4+",
+    "ap": "-1",
+    "traits": [
+     "Arc (Front)",
+     "Deflagrate",
+     "Light AT"
+    ]
+   }
+  ],
+  "Gyges siege claw": [
+   {
+    "range": "-",
+    "dice": "-",
+    "hit": "-",
+    "ap": "-4",
+    "traits": [
+     "Rend",
+     "Wrecker (2)"
+    ]
+   }
+  ],
+  "Thermal spear": [
+   {
+    "range": "8\"",
+    "dice": "1",
+    "hit": "3+",
+    "ap": "-3",
+    "traits": [
+     "Arc (Front)",
+     "Demolisher",
+     "Engine Killer (1)"
+    ]
+   }
+  ],
+  "Reaper chain-cleaver": [
+   {
+    "range": "-",
+    "dice": "-",
+    "hit": "-",
+    "ap": "-",
+    "traits": [
+     "Rend"
+    ]
+   }
+  ],
+  "Twin magna lascannon": [
+   {
+    "range": "25\"",
+    "dice": "2",
+    "hit": "4+",
+    "ap": "-3",
+    "traits": [
+     "Arc (Front)",
+     "Accurate",
+     "Anti-tank"
+    ]
+   }
+  ],
+  "Helios defence missiles": [
+   {
+    "range": "25\"",
+    "dice": "2",
+    "hit": "4+",
+    "ap": "-2",
+    "traits": [
+     "Arc (Front)",
+     "Anti-tank",
+     "Skyfire",
+     "Tracking"
+    ]
+   }
+  ]
+ }
+}
