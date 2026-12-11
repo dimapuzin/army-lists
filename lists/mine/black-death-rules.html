@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rules Reference · Black Death City</title>
+<style>
+:root{
+  --bg:#efe9e6; --surface:#faf6f4; --surface-2:#f3ecea; --ink:#24130f; --muted:#6d5d52;
+  --brass:#8a6a1f; --red:#8e1f17; --teal:#2f6f64; --blue:#2f5f9a; --line:#d9ccc8; --chip:#e8dfdb;
+  --head:"Avenir Next Condensed","Arial Narrow","DIN Condensed",sans-serif;
+  --body:Charter,"Iowan Old Style",Georgia,serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1e1a1c; --surface:#2b2427; --surface-2:#352c30; --ink:#ece3d6; --muted:#ab9b8d;
+    --brass:#d1aa52; --red:#c9473c; --teal:#78b3a6; --blue:#7aa7d9; --line:#4f4146; --chip:#3a2f33;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1e1a1c; --surface:#2b2427; --surface-2:#352c30; --ink:#ece3d6; --muted:#ab9b8d;
+  --brass:#d1aa52; --red:#c9473c; --teal:#78b3a6; --blue:#7aa7d9; --line:#4f4146; --chip:#3a2f33;
+}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{overflow-y:scroll;scrollbar-gutter:stable}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit}
+button,a,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.chip,summary{position:relative}
+.chip::after,summary::after{content:"";position:absolute;inset:-4px -2px}
+:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+
+.hero,.controls,main{max-width:1080px;margin:0 auto;padding-left:16px;padding-right:16px}
+.hero{padding-top:10px;padding-bottom:6px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px}
+.hero .back{flex-basis:100%;font-family:var(--head);font-weight:600;font-size:1rem;color:var(--muted);text-decoration:none}
+.hero .back:hover{color:var(--red)}
+.hero h1{font-family:var(--head);font-weight:700;font-size:clamp(1.35rem,3.2vw,1.75rem);line-height:1.1;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:2px 18px;font-family:var(--head);font-size:1rem;color:var(--muted)}
+.meta b{color:var(--ink);font-weight:700}
+.controls{padding-bottom:10px;display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center}
+.ctrl-label{font-family:var(--head);font-weight:600;color:var(--muted);font-size:1rem;margin-right:4px}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:2px 11px;font-family:var(--head);font-weight:600;font-size:.8rem;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+main{padding-bottom:40px;display:grid;grid-template-columns:minmax(0,1fr);gap:6px}
+.ch>summary{font-family:var(--head);font-weight:700;font-size:1.3rem;color:var(--red);cursor:pointer;padding:8px 2px}
+.ch>.rl{margin:0 0 0 50px}
+.rl>summary{font-family:var(--head);font-weight:700;font-size:1.15rem;color:var(--ink);cursor:pointer;padding:8px 2px}
+.rb{padding:2px 0 10px 50px;font-size:.98rem}
+.sub{margin:4px 0}
+.sub>summary{font-family:var(--head);font-weight:700;font-size:1.08rem;color:var(--brass);cursor:pointer;padding:5px 0}
+.sb{padding-left:20px}
+@media (max-width:560px){.ch>.rl{margin-left:20px}.rb{padding-left:24px}.sb{padding-left:12px}}
+.rb p{margin:4px 0}
+.rb ul,.rb ol{margin:4px 0;padding-left:22px}
+.rb b{font-family:var(--head);font-size:1.02rem}
+.meta a{color:var(--muted)}
+.rb table{margin:6px 0}
+.rb td{white-space:normal;text-align:left;vertical-align:top;font-family:var(--body);font-weight:400;font-size:.95rem}
+.rb td:first-child{font-family:var(--head);font-weight:700;white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="hero">
+  <a class="back" href="../../index.html">← All army lists</a>
+  <h1>Rules reference</h1>
+  <div class="meta"><span>Black Death City · Playtest 1.20</span><a href="black-death-city.html">Guild Mercenaries list →</a></div>
+</div>
+<main>
+<details class="ch"><summary>Chapter 1 · Core Concepts</summary><details class="rl"><summary>Warbands & Fighters</summary><div class="rb" data-k="warbands"></div></details>
+<details class="rl"><summary>Measuring Distances</summary><div class="rb" data-k="measuring"></div></details>
+<details class="rl"><summary>The Battlefield</summary><div class="rb" data-k="battlefield"></div></details>
+<details class="rl"><summary>Dice</summary><div class="rb" data-k="dice"></div></details>
+<details class="rl"><summary>Visibility</summary><div class="rb" data-k="visibility"></div></details>
+<details class="rl"><summary>Sequencing</summary><div class="rb" data-k="sequencing"></div></details>
+<details class="rl"><summary>The Closest Enemy Fighter</summary><div class="rb" data-k="closest"></div></details>
+<details class="rl"><summary>Fighter Scrolls & Values</summary><div class="rb" data-k="values"></div></details>
+<details class="rl"><summary>Life, Damage, Healing & Bloodied</summary><div class="rb" data-k="life"></div></details>
+<details class="rl"><summary>Terrain</summary><div class="rb" data-k="terrain"></div></details></details>
+<details class="ch"><summary>Chapter 2 · Battles</summary><details class="rl"><summary>Setting Up the Battle</summary><div class="rb" data-k="setup"></div></details>
+<details class="rl"><summary>Rounds</summary><div class="rb" data-k="rounds"></div></details>
+<details class="rl"><summary>Ending the Battle</summary><div class="rb" data-k="ending"></div></details>
+<details class="rl"><summary>Activating Fighters</summary><div class="rb" data-k="activating"></div></details>
+<details class="rl"><summary>Moves</summary><div class="rb" data-k="moves"></div></details>
+<details class="rl"><summary>Moving</summary><div class="rb" data-k="moving"></div></details>
+<details class="rl"><summary>Melee Attack Action</summary><div class="rb" data-k="melee"></div></details>
+<details class="rl"><summary>Resolving Attacks</summary><div class="rb" data-k="resolving"></div></details>
+<details class="rl"><summary>Hide Action</summary><div class="rb" data-k="hide"></div></details>
+<details class="rl"><summary>Ranged Attack Action</summary><div class="rb" data-k="ranged"></div></details>
+<details class="rl"><summary>Templates</summary><div class="rb" data-k="templates"></div></details>
+<details class="rl"><summary>Arcane Action</summary><div class="rb" data-k="arcane"></div></details>
+<details class="rl"><summary>Spells</summary><div class="rb" data-k="spells"></div></details></details>
+</main>
+<script>
+function fill(){
+  const r=window.BDR_RULES||{};
+  document.querySelectorAll("[data-k]").forEach(el=>{if(r[el.dataset.k])el.innerHTML=r[el.dataset.k]});
+}
+const s=document.createElement("script");s.src="../../js/black-death-rules.js";s.onload=fill;document.body.appendChild(s);
+</script>
+</body>
+</html>
