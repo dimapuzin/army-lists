@@ -106,20 +106,17 @@ main{padding-bottom:40px;display:grid;grid-template-columns:minmax(0,1fr);gap:6p
 <details class="rl"><summary>Underdog Bonuses</summary><div class="rb" data-k="c5underdog"></div></details>
 <details class="rl"><summary>Strongholds</summary><div class="rb" data-k="c5strong"></div></details>
 <details class="rl"><summary>Holdings</summary><div class="rb" data-k="c5holdings"></div></details>
-<details class="rl"><summary>Holdings: the Entries</summary><div class="rb" data-k="c5hlist"></div></details>
 <details class="rl"><summary>Aftermath Sequence</summary><div class="rb" data-k="c5aftermath"></div></details>
 <details class="rl"><summary>Step 1: Seize Holdings & Upgrade Stronghold</summary><div class="rb" data-k="c5step1"></div></details>
 <details class="rl"><summary>Step 2: Determine Injuries</summary><div class="rb" data-k="c5step2"></div></details>
 <details class="rl"><summary>Step 3: Earn Experience and Advances</summary><div class="rb" data-k="c5step3"></div></details>
 <details class="rl"><summary>Step 4: Explore the City</summary><div class="rb" data-k="c5step4"></div></details>
-<details class="rl"><summary>Exploration Results</summary><div class="rb" data-k="c5explore"></div></details>
 <details class="rl"><summary>Step 5: Collect Income</summary><div class="rb" data-k="c5step5"></div></details>
 <details class="rl"><summary>Step 6: Downtime</summary><div class="rb" data-k="c5step6"></div></details>
 <details class="rl"><summary>Step 7: Update Warband Roster</summary><div class="rb" data-k="c5step7"></div></details>
 <details class="rl"><summary>Curiosities</summary><div class="rb" data-k="c5curio"></div></details>
-<details class="rl"><summary>Curiosities: the Entries</summary><div class="rb" data-k="c5curilist"></div></details>
 <details class="rl"><summary>Relics</summary><div class="rb" data-k="c5relics"></div></details>
-<details class="rl"><summary>Relics: the Entries</summary><div class="rb" data-k="c5relilist"></div></details></details>
+</details>
 <p id="none" hidden>No sections found.</p>
 </main>
 <script>
@@ -137,10 +134,14 @@ function search(){
     let n=0;
     ch.querySelectorAll(":scope>.rl").forEach(r=>{
       const subs=[...r.querySelectorAll(".sub")];
-      const t=!v||has(r), sm=v?subs.filter(has):[];
+      const t=!v||has(r), sm=v?subs.filter(x=>has(x)||[...x.querySelectorAll(".sub")].some(has)):[];
       const show=t||sm.length>0;
       r.hidden=!show;if(show)n++;
-      subs.forEach(x=>{x.hidden=!!v&&!t&&!sm.includes(x);opened(x,v&&sm.includes(x))});
+      subs.forEach(x=>{
+        const own=has(x),kids=[...x.querySelectorAll(".sub")],kid=kids.some(has),anc=x.parentElement.closest(".sub");
+        x.hidden=!!v&&!t&&!(own||kid||(anc&&has(anc)));
+        opened(x,v&&(kids.length?kid:own));
+      });
       opened(r,v&&sm.length>0);
     });
     ch.hidden=!n;opened(ch,v&&n>0);
