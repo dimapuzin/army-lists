@@ -66,7 +66,7 @@ Kill Team 3rd edition, Sanctifiers. Source: Wahapedia page (no roster file). Det
 Kill Team 3rd edition, Warpcoven (Thousand Sons). Copy of the Sanctifiers page with the Boon of Tzeentch pick row on each Sorcerer's operative card. Details in `context/kill-team.md`; gzipped HTML 11.0 KB.
 
 ## Black Death City list (`lists/mine/black-death-city.html`)
-Rules reference page `lists/mine/black-death-rules.html` (Chapters 1-2, collapsed sections, `js/black-death-rules.js`, size limit ignored): see `context/black-death-city.md`.
+Rules reference page `lists/mine/black-death-rules.html` (Chapters 1-3 (no scenarios) and 5, collapsed sections, `js/black-death-rules.js`, size limit ignored): see `context/black-death-city.md`.
 Black Death City playtest 1.20, Guild Mercenaries warband, 989 silver, 10 fighters. Source: `rules/BlackDeathCity-Playtest-1.20.pdf` (pp. 28-30 weapon traits, 59-78 Guild Mercenaries). Details and rulebook page map: `context/black-death-city.md`. Final version, do not restructure unless asked.
 - Kill Team style, no phases or trackers: Show fighter chips (tap the selected chip again to show all, key `bdc-sel`), then one full-width card per distinct loadout: High Wizard, Guild Wizard, Champion (Sword, Flail), Champion (Warhammer), Hunting Dog x3, Guild Mercenary x3. Data in `FIGHTERS` / `WEAP`.
 - Card: name, silver cost, keyword tags, stats | melee weapons table (traits are tap-to-open chips showing the full trait text), equipment with silver costs, special rules and chosen skills (Champion Sword/Flail: Right On Time, Champion Warhammer: Feint; no Seasoned Warrior line), folded "Rules reminders" (gear, held items). Armour shown is the effective value.

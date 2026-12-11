@@ -44,9 +44,10 @@ button,a,summary{touch-action:manipulation;-webkit-tap-highlight-color:transpare
 .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 
 main{padding-bottom:40px;display:grid;grid-template-columns:minmax(0,1fr);gap:6px}
-.ch>summary{font-family:var(--head);font-weight:700;font-size:1.3rem;color:var(--red);cursor:pointer;padding:8px 2px}
+.ch>summary{font-family:var(--head);font-weight:700;font-size:1.3rem;color:var(--red);cursor:pointer;padding:8px 2px;line-height:28px;position:sticky;top:0;z-index:3;background:var(--bg)}
 .ch>.rl{margin:0 0 0 50px}
 .rl>summary{font-family:var(--head);font-weight:700;font-size:1.15rem;color:var(--ink);cursor:pointer;padding:8px 2px}
+.rl[open]>summary{position:sticky;top:44px;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
 .rb{padding:2px 0 10px 50px;font-size:.98rem}
 .sub{margin:4px 0}
 .sub>summary{font-family:var(--head);font-weight:700;font-size:1.08rem;color:var(--brass);cursor:pointer;padding:5px 0}
@@ -56,7 +57,8 @@ main{padding-bottom:40px;display:grid;grid-template-columns:minmax(0,1fr);gap:6p
 .rb ul,.rb ol{margin:4px 0;padding-left:22px}
 .rb b{font-family:var(--head);font-size:1.02rem}
 .meta a{color:var(--muted)}
-.rb table{margin:6px 0}
+.rb table{margin:6px 0;display:block;overflow-x:auto;max-width:100%}
+.rb th{white-space:normal;text-align:left}
 .rb td{white-space:normal;text-align:left;vertical-align:top;font-family:var(--body);font-weight:400;font-size:.95rem}
 .rb td:first-child{font-family:var(--head);font-weight:700;white-space:nowrap}
 </style>
@@ -91,6 +93,29 @@ main{padding-bottom:40px;display:grid;grid-template-columns:minmax(0,1fr);gap:6p
 <details class="rl"><summary>Templates</summary><div class="rb" data-k="templates"></div></details>
 <details class="rl"><summary>Arcane Action</summary><div class="rb" data-k="arcane"></div></details>
 <details class="rl"><summary>Spells</summary><div class="rb" data-k="spells"></div></details></details>
+<details class="ch"><summary>Chapter 3 · Scenarios</summary><details class="rl"><summary>Determining the Scenario</summary><div class="rb" data-k="determining"></div></details>
+<details class="rl"><summary>Battle Groups</summary><div class="rb" data-k="groups"></div></details>
+<details class="rl"><summary>Reserve</summary><div class="rb" data-k="reserve"></div></details>
+<details class="rl"><summary>Treasure</summary><div class="rb" data-k="treasure"></div></details></details>
+<details class="ch"><summary>Chapter 5 · Campaigns</summary><details class="rl"><summary>Campaign Overview</summary><div class="rb" data-k="c5overview"></div></details>
+<details class="rl"><summary>Playing the Campaign</summary><div class="rb" data-k="c5playing"></div></details>
+<details class="rl"><summary>Underdog Bonuses</summary><div class="rb" data-k="c5underdog"></div></details>
+<details class="rl"><summary>Strongholds</summary><div class="rb" data-k="c5strong"></div></details>
+<details class="rl"><summary>Holdings</summary><div class="rb" data-k="c5holdings"></div></details>
+<details class="rl"><summary>Holdings: the Entries</summary><div class="rb" data-k="c5hlist"></div></details>
+<details class="rl"><summary>Aftermath Sequence</summary><div class="rb" data-k="c5aftermath"></div></details>
+<details class="rl"><summary>Step 1: Seize Holdings & Upgrade Stronghold</summary><div class="rb" data-k="c5step1"></div></details>
+<details class="rl"><summary>Step 2: Determine Injuries</summary><div class="rb" data-k="c5step2"></div></details>
+<details class="rl"><summary>Step 3: Earn Experience and Advances</summary><div class="rb" data-k="c5step3"></div></details>
+<details class="rl"><summary>Step 4: Explore the City</summary><div class="rb" data-k="c5step4"></div></details>
+<details class="rl"><summary>Exploration Results</summary><div class="rb" data-k="c5explore"></div></details>
+<details class="rl"><summary>Step 5: Collect Income</summary><div class="rb" data-k="c5step5"></div></details>
+<details class="rl"><summary>Step 6: Downtime</summary><div class="rb" data-k="c5step6"></div></details>
+<details class="rl"><summary>Step 7: Update Warband Roster</summary><div class="rb" data-k="c5step7"></div></details>
+<details class="rl"><summary>Curiosities</summary><div class="rb" data-k="c5curio"></div></details>
+<details class="rl"><summary>Curiosities: the Entries</summary><div class="rb" data-k="c5curilist"></div></details>
+<details class="rl"><summary>Relics</summary><div class="rb" data-k="c5relics"></div></details>
+<details class="rl"><summary>Relics: the Entries</summary><div class="rb" data-k="c5relilist"></div></details></details>
 </main>
 <script>
 function fill(){
