@@ -1,8 +1,8 @@
 window.BDC_RULES = {
 t: {
-  "Arcane": "<i>(Critical hits on 5+)</i> Attack rolls made with this weapon score critical hits on a natural roll of 5 or 6.",
+  "Arcane": "<i>(Critical hits on 5+)</i> Attack rolls made with this weapon of a natural 5 or 6 are successful and score a critical hit.",
   "Bludgeon": "<i>(Critical hits deal 1 damage when saved)</i> Each time an armour roll successfully saves a critical hit scored by this weapon, the target suffers 1 damage.",
-  "Guard": "<i>(1 miss can parry a hit)</i> When a fighter makes a parry, instead of using a hit they can use a missed attack roll from this weapon. They can do this once each melee attack.",
+  "Guard": "<i>(1 miss can parry a hit)</i> Each time this weapon is used in a melee attack, 1 miss from this weapon can be used to parry a hit (but not a critical hit).",
   "Natural Weapon": "<i>(Cannot parry)</i> Attacks made with this weapon cannot be used to parry.",
   "Off-hand": "<i>(1 extra attack)</i> When making a melee attack action, this weapon can be used to make an off-hand attack.",
   "Two-handed": "<i>(1 per fighter. No off-hand attack)</i> A fighter can only be equipped with 1 two-handed weapon.<br>A fighter cannot make off-hand attacks if they are equipped with a two-handed weapon.",
@@ -13,8 +13,7 @@ g: {
   "Grimoire": "<i>Item.</i> Once per battle, after this fighter has made casting roll, you can re-roll the casting roll.",
   "Full-Plate": "<i>Armour value 4+.</i> Fighters equipped with this armour cannot be equipped with two-handed ranged weapons with the exception of a Brace of Pistols.",
   "Shield": "<i>Held Item.</i> Improve this fighter's Armour value by 1, to a maximum of 2+. (For example, 6+ becomes 5+.)",
-  "Wooden Stakes": "<i>Item, Rare: 0-1.</i> Once per battle, while this fighter is engaged in melee with a <i>Undead</i> or <i>Demon</i> fighter that is bloodied, it can use the following bonus action:<br><b>Drive the Stake [Bonus Action]:</b> Pick an enemy <i>Demon</i> or <i>Undead</i> fighter this fighter is engaged in melee with, that is bloodied, to be the target. Roll a dice. On a 2+ the target is immediately taken down. In the aftermath of battle, this fighter earns 10 bonus experience.",
-  "Held": "Some items have the <i>Held Item</i> keyword (eg. Shields). These items count towards the number of melee weapons a fighter can be equipped with instead of the number of items. In addition, they have the following rules:<br><b>Two-Handed Melee Weapons:</b> A fighter can be equipped with a <i>held item</i> and a <i>two-handed</i> melee weapon (eg. a Spear and Shield), however, subtract 1 from the Attacks value of the fighter's <i>two-handed</i> melee weapons.<br><b>Two-Handed Ranged Weapons:</b> A fighter cannot be equipped with a <i>held item</i> and a <i>two-handed</i> ranged weapon."
+  "Held": "Some items have the <i>Held Item</i> keyword (eg. Shields). These items count towards the number of melee weapons a fighter can be equipped with instead of the number of items. In addition, they have the following rule:<br><b>Two-Handed Weapons and Held Items:</b> A fighter cannot be equipped with a <i>held item</i> and a <i>two-handed</i> weapon, unless the weapon is a <i>polearm</i> (eg. a Spear and Shield)."
 },
 l: {
   sanct: [

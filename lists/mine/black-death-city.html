@@ -36,6 +36,7 @@ button,a,summary{touch-action:manipulation;-webkit-tap-highlight-color:transpare
 .hero .back:hover{color:var(--red)}
 .hero h1{font-family:var(--head);font-weight:700;font-size:clamp(1.35rem,3.2vw,1.75rem);line-height:1.1;margin:0}
 .meta{display:flex;flex-wrap:wrap;gap:2px 18px;font-family:var(--head);font-size:1rem;color:var(--muted)}
+.meta a{color:var(--muted)}
 .meta b{color:var(--ink);font-weight:700}
 .controls{padding-bottom:10px;display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center}
 .ctrl-label{font-family:var(--head);font-weight:600;color:var(--muted);font-size:1rem;margin-right:4px}
@@ -94,7 +95,7 @@ details p{font-size:.92rem;margin:3px 0 0}
 <div class="hero">
   <a class="back" href="../../index.html">← All army lists</a>
   <h1>Guild Mercenaries</h1>
-  <div class="meta"><span>Black Death City · Playtest 1.01</span><span id="tot"></span></div>
+  <div class="meta"><span>Black Death City · Playtest 1.20</span><a href="black-death-rules.html">Rules reference →</a><span id="tot"></span></div>
 </div>
 <div class="controls" id="chips"></div>
 <main id="ops"></main>
@@ -102,7 +103,7 @@ details p{font-size:.92rem;margin:3px 0 0}
 const WEAP = {
   staff:["Arcane Staff",2,"-",1,"d3",["Arcane","Off-hand"]],
   sword:["Sword",3,"-",1,"d3",["Guard","Off-hand"]],
-  flail:["Flail",3,"-",1,"d3",["Wrap"]],
+  flail:["Flail",3,"-",1,"d3",["Off-hand","Wrap"]],
   hammer:["Warhammer",3,-1,2,"d3+1",["Bludgeon","Two-handed","Unwieldy"]],
   bite:["Vicious Bite",3,"-",1,"d3",["Natural Weapon"]]
 };
@@ -118,7 +119,7 @@ const FIGHTERS = {
     rules:[["Guild Magic","This fighter knows the Lore of Sanctioned Magic. When they are recruited, pick 1 spell from it to be their signature spell. In addition, at the start of each battle they prepare 1 random spell from it."]]},
   champA:{name:"Guild Champion",sub:"Full-Plate, Sword, Flail",chip:"Champion (Sword, Flail)",n:1,tags:"Champion, Mercenary, Human",cost:90,
     stats:[`5"`,"3+","4+","4+",3,3,5],melee:["sword","flail"],
-    gear:[["Full-Plate",40],["Sword",18],["Flail",14],["Wooden Stakes",5]],
+    gear:[["Full-Plate",40],["Sword",18],["Flail",14]],
     rules:[["Skill: Right On Time","You can re-roll reinforcement rolls made for a battle group that includes this fighter."]]},
   champB:{name:"Guild Champion",sub:"Full-Plate, Warhammer",chip:"Champion (Warhammer)",n:1,tags:"Champion, Mercenary, Human",cost:90,
     stats:[`5"`,"3+","4+","4+",3,3,5],melee:["hammer"],
@@ -126,7 +127,7 @@ const FIGHTERS = {
     rules:[["Skill: Feint","Once per melee attack action, after an enemy has successfully parried one of this fighter's hits, this fighter can attempt a feint. To do so, roll a dice. If the roll equals or exceeds the parry roll, the hit is not parried and it becomes a critical hit."]]},
   dog:{name:"Hunting Dog",n:3,tags:"Beast, Mercenary, Dog",cost:30,
     stats:[`7"`,"3+","-","6+",4,1,3],melee:["bite"],gear:[],
-    rules:[["Sniff 'em Out","Enemy fighters that are hidden are not hidden while they are within 9\" of this fighter."],["Trackers","Each aftermath sequence, when you search the city. If your search party includes any Hunting Dogs, you can re-roll the exploration roll."]]},
+    rules:[["Sniff 'em Out","Enemy fighters that are hidden are not hidden while they are within 9\" of this fighter."],["Trackers","When exploring the city, if your scouting party includes a Hunting Dog, you gain 1 exploration re-roll (units dice only)."]]},
   merc:{name:"Guild Mercenary",sub:"Shield, Sword",n:3,tags:"Henchman, Mercenary, Human",cost:50,
     stats:[`5"`,"4+","4+","5+",3,3,4],melee:["sword"],
     gear:[["Shield",10],["Sword",18]],armourNote:"6+, 5+ with Shield"}

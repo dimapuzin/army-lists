@@ -19,7 +19,7 @@ lists/
     legions-imperialis.html  Legions Imperialis – Ranger Brigade (Solar Auxilia)
   friendly/             Other players' lists
     ironwall.html         Legions Imperialis – BG-XIV «Ironwall» (Death Guard)
-rules/                  Source rulebook PDFs (Black Death City playtest 1.01)
+rules/                  Source rulebook PDFs (Black Death City playtest 1.20)
 js/                     One <list>-rules.js per list: rule texts loaded after the first render
 context/                Per-game notes (sources, data layout, conventions, pitfalls)
 ```
