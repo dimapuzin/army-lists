@@ -16,6 +16,7 @@ lists/
     cities-of-sigmar.html Age of Sigmar – Cities of Sigmar
     sanctifiers.html      Kill Team – Sanctifiers
     black-death-city.html Black Death City – Guild Mercenaries
+    black-death-rules.html  Black Death City – rules reference (core rules and five factions)
     legions-imperialis.html  Legions Imperialis – Ranger Brigade (Solar Auxilia)
   friendly/             Other players' lists
     ironwall.html         Legions Imperialis – BG-XIV «Ironwall» (Death Guard)

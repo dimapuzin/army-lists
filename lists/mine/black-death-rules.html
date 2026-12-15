@@ -32,7 +32,7 @@ button,a,summary{touch-action:manipulation;-webkit-tap-highlight-color:transpare
 :focus-visible{outline:2px solid var(--brass);outline-offset:2px}
 
 .hero,.controls,main{max-width:1080px;margin:0 auto;padding-left:16px;padding-right:16px}
-.hero{padding-top:10px;padding-bottom:6px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px}
+.hero{position:relative;padding-top:10px;padding-bottom:6px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px}
 .hero .back{flex-basis:100%;font-family:var(--head);font-weight:600;font-size:1rem;color:var(--muted);text-decoration:none}
 .hero .back:hover{color:var(--red)}
 .hero h1{font-family:var(--head);font-weight:700;font-size:clamp(1.35rem,3.2vw,1.75rem);line-height:1.1;margin:0}
@@ -43,38 +43,62 @@ button,a,summary{touch-action:manipulation;-webkit-tap-highlight-color:transpare
 .chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:2px 11px;font-family:var(--head);font-weight:600;font-size:.8rem;cursor:pointer;white-space:nowrap}
 .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 
-main{padding-bottom:40px;display:grid;grid-template-columns:minmax(0,1fr);gap:6px}
+main{padding-bottom:40px;display:grid;grid-template-columns:minmax(0,1fr);gap:6px 28px;align-items:start}
+.col{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;min-width:0}
+.col.nores>h2{display:none}
+.col>h2{margin:0;padding:0 2px;font-family:var(--head);font-weight:600;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.split{display:none}
+@media (min-width:760px){main{grid-template-columns:minmax(0,var(--l,1fr)) minmax(0,var(--r,1fr))}
+.split{display:flex;align-items:center;gap:4px;position:absolute;top:10px;right:16px}}
 .ch>summary{font-family:var(--head);font-weight:700;font-size:1.3rem;color:var(--red);cursor:pointer;padding:8px 2px;line-height:28px;position:sticky;top:0;z-index:3;background:var(--bg)}
-.ch>.rl{margin:0 0 0 50px}
+.ch>.rl{margin:0 0 0 20px}
 .rl>summary{font-family:var(--head);font-weight:700;font-size:1.15rem;color:var(--ink);cursor:pointer;padding:8px 2px}
 .rl[open]>summary{position:sticky;top:44px;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
-.rb{padding:2px 0 10px 50px;font-size:.98rem}
+.rb{padding:2px 0 10px 24px;font-size:.98rem;overflow-wrap:break-word}
 .sub{margin:4px 0}
 .sub>summary{font-family:var(--head);font-weight:700;font-size:1.08rem;color:var(--brass);cursor:pointer;padding:5px 0}
-.sb{padding-left:20px}
-@media (max-width:560px){.ch>.rl{margin-left:20px}.rb{padding-left:24px}.sb{padding-left:12px}}
+.sb{padding-left:12px}
 .rb p{margin:4px 0}
 .rb ul,.rb ol{margin:4px 0;padding-left:22px}
 .rb b{font-family:var(--head);font-size:1.02rem}
 .meta a{color:var(--muted)}
 #q{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:8px 12px}
-#none{margin:8px 2px;color:var(--muted)}
+#none{grid-column:1/-1;margin:8px 2px;color:var(--muted)}
 [hidden]{display:none!important}
-.rb table{margin:6px 0;display:block;overflow-x:auto;max-width:100%}
-.rb th{white-space:normal;text-align:left}
-.rb td{white-space:normal;text-align:left;vertical-align:top;font-family:var(--body);font-weight:400;font-size:.95rem}
-.rb td:first-child{font-family:var(--head);font-weight:700;white-space:nowrap}
+.rb table{width:100%;margin:6px 0;border-collapse:collapse}
+.rb th,.rb td{text-align:left;vertical-align:top;padding:2px 6px 2px 0;overflow-wrap:anywhere}
+.rb th{font-family:var(--head)}
+.rb td{font-family:var(--body);font-weight:400;font-size:.95rem}
+.rb td:first-child{font-family:var(--head);font-weight:700}
+.rb table.w th{font-size:.75rem;color:var(--muted);overflow-wrap:normal}
+.rb table.w td{font-size:.88rem}
+.rb .hit{background:var(--chip);outline:2px solid var(--brass);outline-offset:-1px}
+.rb td.tr{font:italic .85rem var(--body);color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:4px}
+.col{container-type:inline-size}
+@container (max-width:330px){
+.rb table.wt,.rb table.wt tbody{display:block}
+.rb table.wt tr{display:flex;flex-wrap:wrap}
+.rb table.wt td,.rb table.wt th{flex:0 0 2.8em;line-height:1.3}
+.rb table.wn th:first-child{display:none}
+.rb table.wn td:first-child,.rb table.wt td.tr,.rb table.wp td:last-child,.rb table.wp th:last-child{flex:1 0 100%}
+}
+@media (max-width:400px){.rb table.w th,.rb table.w td{padding-right:2px;font-size:.74rem}}
+.st{display:flex;flex-wrap:wrap;gap:4px 12px;margin:4px 0}
+.st span{display:flex;flex-direction:column;align-items:center;font-family:var(--head)}
+.st i{font-style:normal;font-size:.72rem;color:var(--muted);text-transform:uppercase}
 </style>
 </head>
 <body>
 <div class="hero">
   <a class="back" href="../../index.html">← All army lists</a>
   <h1>Rules reference</h1>
+  <div class="split" role="group" aria-label="Column widths"><span class="ctrl-label">Columns</span><button class="chip" data-s="1fr 3fr" aria-pressed="false">25 | 75</button><button class="chip" data-s="1fr 1fr" aria-pressed="true">50 | 50</button><button class="chip" data-s="3fr 1fr" aria-pressed="false">75 | 25</button></div>
   <div class="meta"><span>Black Death City · Playtest 1.20</span><a href="black-death-city.html">Guild Mercenaries list →</a></div>
 </div>
-<div class="controls"><input id="q" type="search" placeholder="Search section or sub-section name…" aria-label="Search section or sub-section name" autocomplete="off"></div>
+<div class="controls"><input id="q" type="search" placeholder="Search section, sub-section, weapon or item name…" aria-label="Search section, sub-section, weapon or item name" autocomplete="off"></div>
 <main>
-<details class="ch"><summary>Chapter 1 · Core Concepts</summary><details class="rl"><summary>Warbands & Fighters</summary><div class="rb" data-k="warbands"></div></details>
+<div class="col"><h2>Core rules</h2>
+<details class="ch"><summary>Core Concepts</summary><details class="rl"><summary>Warbands & Fighters</summary><div class="rb" data-k="warbands"></div></details>
 <details class="rl"><summary>Measuring Distances</summary><div class="rb" data-k="measuring"></div></details>
 <details class="rl"><summary>The Battlefield</summary><div class="rb" data-k="battlefield"></div></details>
 <details class="rl"><summary>Dice</summary><div class="rb" data-k="dice"></div></details>
@@ -84,7 +108,7 @@ main{padding-bottom:40px;display:grid;grid-template-columns:minmax(0,1fr);gap:6p
 <details class="rl"><summary>Fighter Scrolls & Values</summary><div class="rb" data-k="values"></div></details>
 <details class="rl"><summary>Life, Damage, Healing & Bloodied</summary><div class="rb" data-k="life"></div></details>
 <details class="rl"><summary>Terrain</summary><div class="rb" data-k="terrain"></div></details></details>
-<details class="ch"><summary>Chapter 2 · Battles</summary><details class="rl"><summary>Setting Up the Battle</summary><div class="rb" data-k="setup"></div></details>
+<details class="ch"><summary>Battles</summary><details class="rl"><summary>Setting Up the Battle</summary><div class="rb" data-k="setup"></div></details>
 <details class="rl"><summary>Rounds</summary><div class="rb" data-k="rounds"></div></details>
 <details class="rl"><summary>Ending the Battle</summary><div class="rb" data-k="ending"></div></details>
 <details class="rl"><summary>Activating Fighters</summary><div class="rb" data-k="activating"></div></details>
@@ -97,11 +121,19 @@ main{padding-bottom:40px;display:grid;grid-template-columns:minmax(0,1fr);gap:6p
 <details class="rl"><summary>Templates</summary><div class="rb" data-k="templates"></div></details>
 <details class="rl"><summary>Arcane Action</summary><div class="rb" data-k="arcane"></div></details>
 <details class="rl"><summary>Spells</summary><div class="rb" data-k="spells"></div></details></details>
-<details class="ch"><summary>Chapter 3 · Scenarios</summary><details class="rl"><summary>Determining the Scenario</summary><div class="rb" data-k="determining"></div></details>
+<details class="ch"><summary>Scenarios</summary><details class="rl"><summary>Determining the Scenario</summary><div class="rb" data-k="determining"></div></details>
 <details class="rl"><summary>Battle Groups</summary><div class="rb" data-k="groups"></div></details>
 <details class="rl"><summary>Reserve</summary><div class="rb" data-k="reserve"></div></details>
 <details class="rl"><summary>Treasure</summary><div class="rb" data-k="treasure"></div></details></details>
-<details class="ch"><summary>Chapter 5 · Campaigns</summary><details class="rl"><summary>Campaign Overview</summary><div class="rb" data-k="c5overview"></div></details>
+<details class="ch"><summary>Warbands</summary><details class="rl"><summary>Recruiting a Warband</summary><div class="rb" data-k="c4intro"></div></details>
+<details class="rl"><summary>Step 1: Pick a Faction</summary><div class="rb" data-k="c4s1"></div></details>
+<details class="rl"><summary>Step 2: Pick an Origin</summary><div class="rb" data-k="c4s2"></div></details>
+<details class="rl"><summary>Step 3: Recruit Fighters</summary><div class="rb" data-k="c4s3"></div></details>
+<details class="rl"><summary>Step 4: Buy Wargear</summary><div class="rb" data-k="c4s4"></div></details>
+<details class="rl"><summary>Step 5: Pick Skills</summary><div class="rb" data-k="c4s5"></div></details>
+<details class="rl"><summary>Step 6: Calculate your Warband Rating</summary><div class="rb" data-k="c4s6"></div></details>
+<details class="rl"><summary>Skills</summary><div class="rb" data-k="c4skills"></div></details></details>
+<details class="ch"><summary>Campaigns</summary><details class="rl"><summary>Campaign Overview</summary><div class="rb" data-k="c5overview"></div></details>
 <details class="rl"><summary>Playing the Campaign</summary><div class="rb" data-k="c5playing"></div></details>
 <details class="rl"><summary>Underdog Bonuses</summary><div class="rb" data-k="c5underdog"></div></details>
 <details class="rl"><summary>Strongholds</summary><div class="rb" data-k="c5strong"></div></details>
@@ -117,6 +149,49 @@ main{padding-bottom:40px;display:grid;grid-template-columns:minmax(0,1fr);gap:6p
 <details class="rl"><summary>Curiosities</summary><div class="rb" data-k="c5curio"></div></details>
 <details class="rl"><summary>Relics</summary><div class="rb" data-k="c5relics"></div></details>
 </details>
+</div>
+<div class="col"><h2>Factions</h2>
+<details class="ch"><summary>Guild Mercenaries</summary><details class="rl"><summary>Origins</summary><div class="rb" data-k="gmorigins"></div></details>
+<details class="rl"><summary>Strongholds</summary><div class="rb" data-k="gmstrong"></div></details>
+<details class="rl"><summary>Stronghold Upgrades</summary><div class="rb" data-k="gmupg"></div></details>
+<details class="rl"><summary>Fighters List</summary><div class="rb" data-k="gmlist"></div></details>
+<details class="rl"><summary>Guild Armoury</summary><div class="rb" data-k="gmarm"></div></details>
+<details class="rl"><summary>Spell Lores</summary><div class="rb" data-k="gmspells"></div></details>
+<details class="rl"><summary>Skills</summary><div class="rb" data-k="gmskills"></div></details>
+<details class="rl"><summary>Fighter Scrolls</summary><div class="rb" data-k="gmscrolls"></div></details></details>
+<details class="ch"><summary>Verminkin</summary><details class="rl"><summary>Origins</summary><div class="rb" data-k="vkorigins"></div></details>
+<details class="rl"><summary>Strongholds</summary><div class="rb" data-k="vkstrong"></div></details>
+<details class="rl"><summary>Stronghold Upgrades</summary><div class="rb" data-k="vkupg"></div></details>
+<details class="rl"><summary>Fighters List</summary><div class="rb" data-k="vklist"></div></details>
+<details class="rl"><summary>Verminkin Armoury</summary><div class="rb" data-k="vkarm"></div></details>
+<details class="rl"><summary>Spell Lores</summary><div class="rb" data-k="vkspells"></div></details>
+<details class="rl"><summary>Skills</summary><div class="rb" data-k="vkskills"></div></details>
+<details class="rl"><summary>Fighter Scrolls</summary><div class="rb" data-k="vkscrolls"></div></details></details>
+<details class="ch"><summary>Death Covens</summary><details class="rl"><summary>Origins</summary><div class="rb" data-k="dcorigins"></div></details>
+<details class="rl"><summary>Strongholds</summary><div class="rb" data-k="dcstrong"></div></details>
+<details class="rl"><summary>Stronghold Upgrades</summary><div class="rb" data-k="dcupg"></div></details>
+<details class="rl"><summary>Fighters List</summary><div class="rb" data-k="dclist"></div></details>
+<details class="rl"><summary>Coven Armoury</summary><div class="rb" data-k="dcarm"></div></details>
+<details class="rl"><summary>Spell Lores</summary><div class="rb" data-k="dcspells"></div></details>
+<details class="rl"><summary>Skills</summary><div class="rb" data-k="dcskills"></div></details>
+<details class="rl"><summary>Fighter Scrolls</summary><div class="rb" data-k="dcscrolls"></div></details></details>
+<details class="ch"><summary>The Blighted Cloister</summary><details class="rl"><summary>Origins</summary><div class="rb" data-k="bcorigins"></div></details>
+<details class="rl"><summary>Strongholds</summary><div class="rb" data-k="bcstrong"></div></details>
+<details class="rl"><summary>Stronghold Upgrades</summary><div class="rb" data-k="bcupg"></div></details>
+<details class="rl"><summary>Fighters List</summary><div class="rb" data-k="bclist"></div></details>
+<details class="rl"><summary>Cloister Armoury</summary><div class="rb" data-k="bcarm"></div></details>
+<details class="rl"><summary>Spell Lores</summary><div class="rb" data-k="bcspells"></div></details>
+<details class="rl"><summary>Skills</summary><div class="rb" data-k="bcskills"></div></details>
+<details class="rl"><summary>Fighter Scrolls</summary><div class="rb" data-k="bcscrolls"></div></details></details>
+<details class="ch"><summary>Nachtwraiths</summary><details class="rl"><summary>Origins</summary><div class="rb" data-k="nworigins"></div></details>
+<details class="rl"><summary>Strongholds</summary><div class="rb" data-k="nwstrong"></div></details>
+<details class="rl"><summary>Stronghold Upgrades</summary><div class="rb" data-k="nwupg"></div></details>
+<details class="rl"><summary>Fighters List</summary><div class="rb" data-k="nwlist"></div></details>
+<details class="rl"><summary>Spectral Armoury</summary><div class="rb" data-k="nwarm"></div></details>
+<details class="rl"><summary>Spell Lores</summary><div class="rb" data-k="nwspells"></div></details>
+<details class="rl"><summary>Skills</summary><div class="rb" data-k="nwskills"></div></details>
+<details class="rl"><summary>Fighter Scrolls</summary><div class="rb" data-k="nwscrolls"></div></details></details>
+</div>
 <p id="none" hidden>No sections found.</p>
 </main>
 <script>
@@ -129,7 +204,12 @@ const q=document.getElementById("q");
 function opened(d,on){if(on){if(!d.open){d.open=true;d.dataset.so="1"}}else if(d.dataset.so){d.open=false;delete d.dataset.so}}
 function search(){
   const v=q.value.trim().toLowerCase();let any=false;
-  const has=e=>e.firstElementChild.textContent.toLowerCase().includes(v);
+  const NM=".w td:first-child:not(.tr),[data-k$=arm] p>b",m=n=>n.textContent.toLowerCase().includes(v);
+  document.querySelectorAll(".hit").forEach(n=>n.classList.remove("hit"));
+  const has=e=>{
+    let r=e.firstElementChild.textContent.toLowerCase().includes(v);
+    if(v)e.querySelectorAll(NM).forEach(n=>{if(n.closest(".sub,.rl")===e&&m(n)){r=true;n.classList.add("hit")}});
+    return r};
   document.querySelectorAll(".ch").forEach(ch=>{
     let n=0;
     ch.querySelectorAll(":scope>.rl").forEach(r=>{
@@ -147,9 +227,14 @@ function search(){
     ch.hidden=!n;opened(ch,v&&n>0);
     if(n)any=true;
   });
+  document.querySelectorAll(".col").forEach(c=>c.classList.toggle("nores",![...c.querySelectorAll(".ch")].some(h=>!h.hidden)));
   document.getElementById("none").hidden=any;
 }
 q.addEventListener("input",search);
+const mn=document.querySelector("main"),sp=[...document.querySelectorAll(".split .chip")];
+function split(v){const [l,r]=v.split(" ");mn.style.setProperty("--l",l);mn.style.setProperty("--r",r);sp.forEach(b=>b.setAttribute("aria-pressed",b.dataset.s===v))}
+sp.forEach(b=>b.onclick=()=>{split(b.dataset.s);try{localStorage.setItem("bdr-split",b.dataset.s)}catch(e){}});
+try{const v=localStorage.getItem("bdr-split");if(sp.some(b=>b.dataset.s===v))split(v)}catch(e){}
 const s=document.createElement("script");s.src="../../js/black-death-rules.js";s.onload=fill;document.body.appendChild(s);
 </script>
 </body>
