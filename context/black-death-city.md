@@ -9,6 +9,12 @@ Playtest rulebook 1.21 (`rules/BlackDeathCity-Playtest-1.21.pdf`, replaced 1.20;
 - Spells are collapsed (`details`); signature spells are outlined red with a "Signature" tag: Wizard Eldritch Barrier + Flaming Weapon, Guild Wizard Eldritch Barrier (`sig` in `FIGHTERS`).
 - Armour shown is the effective value (Full-Plate 4+, Shield makes 6+ into 5+).
 
+## Page `lists/mine/black-death-hunters.html` (Captain's Warband)
+- Second Guild Mercenaries warband, copy of the first page plus a full-width "Ranged weapons" table (`RANGED`); `localStorage` key `bdc2-sel`. Rule texts are shared with the first page in `js/black-death-city-rules.js` (traits Brace, Heavy, Misfire, Polearm, Reload and gear Grappling Hook, Silver Bullets, Torchlight, Wooden Stakes were added for it).
+- Roster (source: user's spreadsheet screenshots, then edited): Guild Captain (Long Rifle, Grappling Hook, Dagger; skills Blackpowder Specialist = re-roll misfire, Crackshot = crit on natural 5-6), Witch Hunter's Apprentice x2 as two cards (one with Wooden Stakes 201s, one without 196s; Blackpowder Pistol, Silver Bullets, Full-Plate, Halberd; Torchlight 4s is carried in the stash, shown under "Stash", not used for now, so the Halberd is not Unwieldy), Hunting Dog x2, Guild Mercenary x2 (Shield, Axe; Cuirass removed by the user), Guild Recruit x3 (Shield, Mace). `stash` items count toward the cost but not toward equipment/held-item rules.
+- Page total 996 silver (the user's first sheet said 998 and priced the Torchlight at 5s; the book price 4s is used). Wooden Stakes (Rare 0-1) is on one Apprentice only, as the book requires.
+- Apprentice and Captain skills are not in the Seasoned Warrior line; Captain picks 2 (Veteran of the City).
+
 ## Status
 Page is final (user decision). Page weight: HTML 4.9 KB gzipped, rules JS 2.5 KB.
 

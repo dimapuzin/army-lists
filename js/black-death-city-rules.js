@@ -2,9 +2,14 @@ window.BDC_RULES = {
 t: {
   "Arcane": "<i>(Critical hits on 5+)</i> Attack rolls made with this weapon of a natural 5 or 6 are successful and score a critical hit.",
   "Bludgeon": "<i>(Critical hits deal 1 damage when saved)</i> Each time an armour roll successfully saves a critical hit scored by this weapon, the target suffers 1 damage.",
+  "Brace": "<i>(Initiative vs charging fighters)</i> If a fighter uses this weapon while they are the defending fighter, they automatically have the initiative if the attacking fighter charged this activation.",
   "Guard": "<i>(1 miss can parry a hit)</i> Each time this weapon is used in a melee attack, 1 miss from this weapon can be used to parry a hit (but not a critical hit).",
+  "Heavy": "<i>(Move or Attack)</i> This weapon cannot be used to make an attack if the fighter has made a move during the same activation. In addition, if this weapon has been used to make an attack, the fighter cannot make a move in that same activation.",
+  "Misfire": "<i>(On a natural 1)</i> If any attack rolls for a ranged attack made with this weapon are a natural 1, the weapon misfires. After any other attack rolls have been resolved, make a misfire roll (d6):<br><b>1 Backfire:</b> <i>The weapon explodes in the firer’s hands.</i> The fighter suffers d3 damage. This weapon cannot be used again during this battle.<br><b>2 Clogged:</b> <i>Blackpowder residue fouls the ignition channel.</i> This weapon cannot be used again during this battle.<br><b>3-6 Flash-in-the-Pan:</b> <i>The priming powder ignites, but the main charge fails to fire.</i> The attack misses as normal.",
   "Natural Weapon": "<i>(Cannot parry)</i> Attacks made with this weapon cannot be used to parry.",
   "Off-hand": "<i>(1 extra attack)</i> When making a melee attack action, this weapon can be used to make an off-hand attack.",
+  "Polearm": "<i>(Can be equipped with a Held Item, gains Unwieldy)</i> Fighters equipped with this weapon can still be equipped with Held Items (eg. Shields). If they do so, this weapon gains the Unwieldy weapon trait.",
+  "Reload": "<i>(Forgo a Move or Action to reload)</i> This weapon begins the battle loaded. Each time this weapon is used to make an attack, before it can be used again, the fighter must reload it. To reload a weapon, the fighter must forgo either their Move or their Action during their activation. A fighter cannot reload a weapon while engaged in melee.",
   "Two-handed": "<i>(1 per fighter. No off-hand attack)</i> A fighter can only be equipped with 1 two-handed weapon.<br>A fighter cannot make off-hand attacks if they are equipped with a two-handed weapon.",
   "Unwieldy": "<i>(-1 to attack rolls)</i> Subtract 1 from attack rolls made with this weapon.",
   "Wrap": "<i>(Cannot parry or be parried)</i> Attacks made by this weapon cannot be parried, and they cannot be used to parry another attack."
@@ -13,6 +18,10 @@ g: {
   "Grimoire": "<i>Item.</i> Once per battle, after this fighter has made casting roll, you can re-roll the casting roll.",
   "Full-Plate": "<i>Armour value 4+.</i> Fighters equipped with this armour cannot be equipped with two-handed ranged weapons with the exception of a Brace of Pistols.",
   "Shield": "<i>Held Item.</i> Improve this fighter's Armour value by 1, to a maximum of 2+. (For example, 6+ becomes 5+.)",
+  "Grappling Hook": "<i>Item. Rare 0-2.</i> This fighter can climb high walls in the same manner as ladders.",
+  "Silver Bullets": "<i>Item.</i> If the fighter is equipped with any of the following ranged weapons, those weapons gain the Arcane weapon trait: Blackpowder Pistol, Brace of Pistols, Heirloom Duelling Pistol, Repeater Pistol.",
+  "Torchlight": "<i>Held Item.</i> Worsen the Armour value of enemy Demon and Undead fighters by 1 while they are engaged with any fighters equipped with this item.",
+  "Wooden Stakes": "<i>Item. Rare 0-1.</i> Once per battle, while this fighter is engaged in melee with a Demon or Undead fighter that is bloodied, it can use the following bonus action:<br><b>Drive the Stake [Bonus Action]:</b> Pick an enemy Demon or Undead fighter this fighter is engaged in melee with, that is bloodied, to be the target. Roll a dice. On a 2+ the target is immediately taken down. In the aftermath of battle, this fighter earns 10 bonus experience.",
   "Held": "Some items have the <i>Held Item</i> keyword (eg. Shields). These items count towards the number of melee weapons a fighter can be equipped with instead of the number of items. In addition, they have the following rule:<br><b>Two-Handed Weapons and Held Items:</b> A fighter cannot be equipped with a <i>held item</i> and a <i>two-handed</i> weapon, unless the weapon is a <i>polearm</i> (eg. a Spear and Shield)."
 },
 l: {

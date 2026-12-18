@@ -73,6 +73,9 @@ Black Death City playtest 1.21, Guild Mercenaries warband, 989 silver, 10 fighte
 - Wizard and Guild Wizard cards list all six spells of the Lore of Sanctioned Magic as collapsed rows (name, type, casting value); signature spells are outlined red with a "Signature" tag (Wizard: Eldritch Barrier, Flaming Weapon; Guild Wizard: Eldritch Barrier).
 - Rule texts (spells, gear, traits) live in `js/black-death-city-rules.js` (`window.BDC_RULES`: `t` traits, `g` gear, `l` lores; the Lore of the Saints entry is unused since the Cleric was swapped for a Guild Wizard), filled by `fill()` after load.
 
+## Black Death City, Captain's Warband (`lists/mine/black-death-hunters.html`)
+Second Guild Mercenaries warband (996 silver, 10 fighters), same page design as the first one plus a Ranged weapons table; shares `js/black-death-city-rules.js`. Details and open roster points (sheet total was 998): `context/black-death-city.md`. Gzipped HTML 4.9 KB.
+
 ## Legions Imperialis lists (`lists/mine/legions-imperialis.html`, `lists/friendly/ironwall.html`)
 - Ranger Brigade (mine, Solar Auxilia, 750 pts: Sub-Cohort 370 + Pioneer Company 380) and BG-XIV «Ironwall» (friendly list, Loyalist Legiones Astartes / Death Guard, 750 pts: Demi-company 440 + Brethren of Iron 310). Source: pasted roster text plus Epic Heresy pages (Legion Builder cannot be read).
 - Layout differs from the other games: no phases, rail or trackers. Show unit chips, Formation control (models-lost counters per formation, Break Point, BROKEN badge, folded per formation on phones, saved in `localStorage`), then per formation one full-width unit card (models, weapons, collapsed upgrades, one "Rules & traits" row of tap-to-open names). Formation rules appear when a unit is picked. A unit in several formations gets one card.
