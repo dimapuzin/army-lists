@@ -21,7 +21,7 @@
   --bg:#1e1a1c; --surface:#2b2427; --surface-2:#352c30; --ink:#ece3d6; --muted:#ab9b8d;
   --brass:#d1aa52; --red:#c9473c; --teal:#78b3a6; --blue:#7aa7d9; --line:#4f4146; --chip:#3a2f33;
 }
-:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{padding-bottom:env(safe-area-inset-bottom,0px)}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-text-size-adjust:100%}
 button{font:inherit;color:inherit}
@@ -30,13 +30,16 @@ button,a,summary{touch-action:manipulation;-webkit-tap-highlight-color:transpare
 .chip::after,summary::after{content:"";position:absolute;inset:-4px -2px}
 :focus-visible{outline:2px solid var(--brass);outline-offset:2px}
 
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.bar>div{max-width:1080px;height:43px;margin:0 auto;padding:0 6px 0 16px;display:flex;align-items:stretch;font-family:var(--head);font-weight:700;font-size:1.05rem}
+.bar span{flex:1;min-width:0;align-self:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar a,.bar button{display:flex;align-items:center;white-space:nowrap;border:0;border-left:1px solid var(--line);background:none;color:var(--red);padding:0 14px;font:inherit;text-decoration:none;cursor:pointer}
 .hero,.controls,main{max-width:1080px;margin:0 auto;padding-left:16px;padding-right:16px}
 .hero{padding-top:10px;padding-bottom:6px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px}
 .hero .back{flex-basis:100%;font-family:var(--head);font-weight:600;font-size:1rem;color:var(--muted);text-decoration:none}
 .hero .back:hover{color:var(--red)}
 .hero h1{font-family:var(--head);font-weight:700;font-size:clamp(1.35rem,3.2vw,1.75rem);line-height:1.1;margin:0}
 .meta{display:flex;flex-wrap:wrap;gap:2px 18px;font-family:var(--head);font-size:1rem;color:var(--muted)}
-.meta a{color:var(--muted)}
 .meta b{color:var(--ink);font-weight:700}
 .controls{padding-bottom:10px;display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center}
 .ctrl-label{font-family:var(--head);font-weight:600;color:var(--muted);font-size:1rem;margin-right:4px}
@@ -82,10 +85,11 @@ details p{font-size:.92rem;margin:3px 0 0}
 </style>
 </head>
 <body>
+<div class="bar"><div><span>Warband</span><a href="black-death-rules.html">Rules</a><button type="button" id="toTop" aria-label="Back to the top of the page">↑ Top</button></div></div>
 <div class="hero">
   <a class="back" href="../../index.html">← All army lists</a>
   <h1>Guild Mercenaries · Captain's Warband</h1>
-  <div class="meta"><span>Black Death City · Playtest 1.21</span><a href="black-death-city.html">First warband</a><a href="black-death-rules.html">Rules reference →</a><span id="tot"></span></div>
+  <div class="meta"><span>Black Death City · Playtest 1.21</span><span id="tot"></span></div>
 </div>
 <div class="controls" id="chips"></div>
 <main id="ops"></main>
@@ -180,6 +184,7 @@ document.getElementById("chips").addEventListener("click",e=>{
   try{sel?localStorage.setItem("bdc2-sel",sel):localStorage.removeItem("bdc2-sel")}catch(x){}
   render();
 });
+document.getElementById("toTop").onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
 render();
 const s=document.createElement("script");s.src="../../js/black-death-city-rules.js";s.onload=fill;document.body.appendChild(s);
 </script>

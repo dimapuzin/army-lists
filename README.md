@@ -15,7 +15,7 @@ lists/
     machine-spirit.html   Adeptus Mechanicus – The Inevitable Force of Machine Spirit
     cities-of-sigmar.html Age of Sigmar – Cities of Sigmar
     sanctifiers.html      Kill Team – Sanctifiers
-    black-death-city.html Black Death City – Guild Mercenaries
+    black-death-hunters.html  Black Death City – Captain's Warband
     black-death-rules.html  Black Death City – rules reference (core rules and five factions)
     legions-imperialis.html  Legions Imperialis – Ranger Brigade (Solar Auxilia)
   friendly/             Other players' lists

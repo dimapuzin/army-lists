@@ -21,7 +21,7 @@
   --bg:#1e1a1c; --surface:#2b2427; --surface-2:#352c30; --ink:#ece3d6; --muted:#ab9b8d;
   --brass:#d1aa52; --red:#c9473c; --teal:#78b3a6; --blue:#7aa7d9; --line:#4f4146; --chip:#3a2f33;
 }
-:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bar:calc(44px + env(safe-area-inset-top,0px));padding-bottom:env(safe-area-inset-bottom,0px)}
 html{overflow-y:scroll;scrollbar-gutter:stable}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-text-size-adjust:100%}
@@ -31,6 +31,10 @@ button,a,summary{touch-action:manipulation;-webkit-tap-highlight-color:transpare
 .chip::after,summary::after{content:"";position:absolute;inset:-4px -2px}
 :focus-visible{outline:2px solid var(--brass);outline-offset:2px}
 
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.bar>div{max-width:1080px;height:43px;margin:0 auto;padding:0 6px 0 16px;display:flex;align-items:stretch;font-family:var(--head);font-weight:700;font-size:1.05rem}
+.bar span{flex:1;min-width:0;align-self:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar a,.bar button{display:flex;align-items:center;white-space:nowrap;border:0;border-left:1px solid var(--line);background:none;color:var(--red);padding:0 14px;font:inherit;text-decoration:none;cursor:pointer}
 .hero,.controls,main{max-width:1080px;margin:0 auto;padding-left:16px;padding-right:16px}
 .hero{position:relative;padding-top:10px;padding-bottom:6px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px}
 .hero .back{flex-basis:100%;font-family:var(--head);font-weight:600;font-size:1rem;color:var(--muted);text-decoration:none}
@@ -50,10 +54,10 @@ main{padding-bottom:40px;display:grid;grid-template-columns:minmax(0,1fr);gap:6p
 .split{display:none}
 @media (min-width:760px){main{grid-template-columns:minmax(0,var(--l,1fr)) minmax(0,var(--r,1fr))}
 .split{display:flex;align-items:center;gap:4px;position:absolute;top:10px;right:16px}}
-.ch>summary{font-family:var(--head);font-weight:700;font-size:1.3rem;color:var(--red);cursor:pointer;padding:8px 2px;line-height:28px;position:sticky;top:0;z-index:3;background:var(--bg)}
+.ch>summary{font-family:var(--head);font-weight:700;font-size:1.3rem;color:var(--red);cursor:pointer;padding:8px 2px;line-height:28px;position:sticky;top:var(--bar);z-index:3;background:var(--bg)}
 .ch>.rl{margin:0 0 0 20px}
 .rl>summary{font-family:var(--head);font-weight:700;font-size:1.15rem;color:var(--ink);cursor:pointer;padding:8px 2px}
-.rl[open]>summary{position:sticky;top:44px;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+.rl[open]>summary{position:sticky;top:calc(var(--bar) + 44px);z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
 .rb{padding:2px 0 10px 24px;font-size:.98rem;overflow-wrap:break-word}
 .sub{margin:4px 0}
 .sub>summary{font-family:var(--head);font-weight:700;font-size:1.08rem;color:var(--brass);cursor:pointer;padding:5px 0}
@@ -61,7 +65,6 @@ main{padding-bottom:40px;display:grid;grid-template-columns:minmax(0,1fr);gap:6p
 .rb p{margin:4px 0}
 .rb ul,.rb ol{margin:4px 0;padding-left:22px}
 .rb b{font-family:var(--head);font-size:1.02rem}
-.meta a{color:var(--muted)}
 #q{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:8px 12px}
 #none{grid-column:1/-1;margin:8px 2px;color:var(--muted)}
 [hidden]{display:none!important}
@@ -90,11 +93,12 @@ main{padding-bottom:40px;display:grid;grid-template-columns:minmax(0,1fr);gap:6p
 </style>
 </head>
 <body>
+<div class="bar"><div><span>Rules</span><a href="black-death-hunters.html">Captain's Warband</a><button type="button" id="toTop" aria-label="Back to the top of the page">↑ Top</button></div></div>
 <div class="hero">
   <a class="back" href="../../index.html">← All army lists</a>
   <h1>Rules reference</h1>
   <div class="split" role="group" aria-label="Column widths"><span class="ctrl-label">Columns</span><button class="chip" data-s="1fr 3fr" aria-pressed="false">25 | 75</button><button class="chip" data-s="1fr 1fr" aria-pressed="true">50 | 50</button><button class="chip" data-s="3fr 1fr" aria-pressed="false">75 | 25</button></div>
-  <div class="meta"><span>Black Death City · Playtest 1.21</span><a href="black-death-city.html">Guild Mercenaries list →</a></div>
+  <div class="meta"><span>Black Death City · Playtest 1.21</span></div>
 </div>
 <div class="controls"><input id="q" type="search" placeholder="Search section, sub-section, weapon or item name…" aria-label="Search section, sub-section, weapon or item name" autocomplete="off"></div>
 <main>
@@ -233,6 +237,7 @@ function search(){
   document.getElementById("none").hidden=any;
 }
 q.addEventListener("input",search);
+document.getElementById("toTop").onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
 const mn=document.querySelector("main"),sp=[...document.querySelectorAll(".split .chip")];
 function split(v){const [l,r]=v.split(" ");mn.style.setProperty("--l",l);mn.style.setProperty("--r",r);sp.forEach(b=>b.setAttribute("aria-pressed",b.dataset.s===v))}
 sp.forEach(b=>b.onclick=()=>{split(b.dataset.s);try{localStorage.setItem("bdr-split",b.dataset.s)}catch(e){}});
